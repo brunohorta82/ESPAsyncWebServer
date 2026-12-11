@@ -368,7 +368,7 @@ class AsyncWebServerResponse {
     size_t _ackedLength;
     size_t _writtenLength;
     WebResponseState _state;
-    const char* _responseCodeToString(int code);
+    const char* _responseCodeToString(int code); // in flash (PSTR)
 
   public:
     AsyncWebServerResponse();
